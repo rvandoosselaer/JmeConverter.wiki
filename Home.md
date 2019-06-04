@@ -49,8 +49,8 @@ This will create a file `cylinder.j3o` in the `~/Downloads` folder next to the o
 **Note:** it's possible to supply multiple files to the `jmeconverter` executable. These files will be processed in sequence.
 
 ## Advanced usage
-It's possible to make changes to the model before it's saved by supplying a `groovy` script. The JmeConverter utility will look for a groovy script in the same directory as the model. When the script is found, the script will be run against the loaded model.\
-eg. When the model `~/Downloads/cylinder.blend` is specified, the JmeConverter utility will look for a `~/Downloads/cylinder.groovy` script.
+It's possible to make changes to the model before it's saved by supplying a `groovy` script. The JmeConverter utility will look for a groovy script in the same directory as the model. When a script is found, it will be compiled and evaluated.\
+e.g. When the model `~/Downloads/cylinder.blend` is specified, the JmeConverter utility will look for a `~/Downloads/cylinder.groovy` script.
 
 In the groovy script, you can access the Spatial of the model from the bindings.
 ```groovy
