@@ -17,7 +17,6 @@ The output of the command should be something similar to:
 $ ./jmeconverter ~/Downloads/cylinder.blend 
 JmeConverter v0.1.0
 INFO  Loading ~/Downloads/cylinder.blend
-WARN  There were problems with triangulating the faces of a mesh: Cylinder Unable to find two closest vertices while triangulating face.
 INFO  Node(cylinder.blend)
 INFO    - worldBounds: BoundingBox [Center: (0.0, 0.0, 0.0)  xExtent: 1.0  yExtent: 1.0  zExtent: 1.0]
 INFO    - localTranslation: (0.0, 0.0, 0.0)
@@ -75,7 +74,6 @@ If we run the converter now, we get the following output:
 $ ./jmeconverter ~/Downloads/cylinder.blend 
 JmeConverter v0.1.0
 INFO  Loading ~/Downloads/cylinder.blend
-WARN  There were problems with triangulating the faces of a mesh: Cylinder Unable to find two closest vertices while triangulating face.
 INFO  Running script ~/Downloads/cylinder.groovy
 INFO  Node(Test from groovy)
 INFO    - worldBounds: BoundingBox [Center: (0.0, 0.0, 0.0)  xExtent: 1.0  yExtent: 1.0  zExtent: 1.0]
