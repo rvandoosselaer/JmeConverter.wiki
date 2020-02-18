@@ -1,7 +1,7 @@
 Welcome to the JmeConverter wiki!
 
 ## Getting started
-Download the latest version from the [releases](https://github.com/randomstack/JmeConverter/releases) page on GitHub.
+Download the latest version from the [releases](https://github.com/rvandoosselaer/JmeConverter/releases) page on GitHub.
 
 Once downloaded, extract the archive and go to the /bin folder. In the /bin folder you find the `jmeconverter.bat` executable for Windows systems and the `jmeconverter` executable for Unix systems.
 
@@ -13,9 +13,16 @@ $ ./jmeconverter ~/Downloads/cylinder.blend
 ```
 
 The output of the command should be something similar to:
-```
-$ ./jmeconverter ~/Downloads/cylinder.blend 
-JmeConverter v0.1.0
+```bash
+$ ./jmeconverter ~/Downloads/cylinder.blend
+      _                 ____                          _            
+     | |_ __ ___   ___ / ___|___  _ ____   _____ _ __| |_ ___ _ __ 
+  _  | | '_ ` _ \ / _ \ |   / _ \| '_ \ \ / / _ \ '__| __/ _ \ '__|
+ | |_| | | | | | |  __/ |__| (_) | | | \ V /  __/ |  | ||  __/ |   
+  \___/|_| |_| |_|\___|\____\___/|_| |_|\_/ \___|_|   \__\___|_|   
+                                                                   
+JmeConverter v1.0.0
+
 INFO  Loading ~/Downloads/cylinder.blend
 INFO  Node(cylinder.blend)
 INFO    - worldBounds: BoundingBox [Center: (0.0, 0.0, 0.0)  xExtent: 1.0  yExtent: 1.0  zExtent: 1.0]
@@ -41,7 +48,7 @@ INFO            Material[name=null, def=Unshaded, tech=null]
 INFO              Boolean BackfaceShadows : true
 INFO              Float PointSize : 1.0
 INFO              Vector4 Color : 0.2 0.2 0.2 1.0
-INFO  Saving cylinder.blend (Node) to ~/Downloads/cylinder.j3o
+INFO  Saving Node(cylinder.blend) to ~/Downloads/cylinder.j3o
 ```
 
 This will create a file `cylinder.j3o` in the `~/Downloads` folder next to the original file.
@@ -71,8 +78,15 @@ spatial.name = "Test from groovy"
 
 If we run the converter now, we get the following output:
 ```bash
-$ ./jmeconverter ~/Downloads/cylinder.blend 
-JmeConverter v0.1.0
+$ ./jmeconverter ~/Downloads/cylinder.blend
+      _                 ____                          _            
+     | |_ __ ___   ___ / ___|___  _ ____   _____ _ __| |_ ___ _ __ 
+  _  | | '_ ` _ \ / _ \ |   / _ \| '_ \ \ / / _ \ '__| __/ _ \ '__|
+ | |_| | | | | | |  __/ |__| (_) | | | \ V /  __/ |  | ||  __/ |   
+  \___/|_| |_| |_|\___|\____\___/|_| |_|\_/ \___|_|   \__\___|_|   
+                                                                   
+JmeConverter v1.0.0
+
 INFO  Loading ~/Downloads/cylinder.blend
 INFO  Running script ~/Downloads/cylinder.groovy
 INFO  Node(Test from groovy)
@@ -99,7 +113,7 @@ INFO            Material[name=null, def=Unshaded, tech=null]
 INFO              Boolean BackfaceShadows : true
 INFO              Float PointSize : 1.0
 INFO              Vector4 Color : 0.2 0.2 0.2 1.0
-INFO  Saving Test from groovy (Node) to ~/Downloads/cylinder.j3o
+INFO  Saving Node(Test from groovy) to ~/Downloads/cylinder.j3o
 ```
 
 In the output you notice that the script is invoked:
@@ -109,5 +123,5 @@ INFO  Running script ~/Downloads/cylinder.groovy
 
 When the model is persisted at the end, we see that the name is changed by the script:
 ```bash
-INFO  Saving Test from groovy (Node) to ~/Downloads/cylinder.j3o
+INFO  Saving Node(Test from groovy) to ~/Downloads/cylinder.j3o
 ```
